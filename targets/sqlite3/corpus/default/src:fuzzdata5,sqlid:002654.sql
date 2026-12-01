@@ -1,1 +1,1 @@
-	SELECT nullif(2,1)  ""WHERE""&""*""*""OR""OR"AT s0AT +"
+úÎ%	SELECT nullif(2,1)  ""WHERE""&""*""*""OR""OR"AT s0AT +"

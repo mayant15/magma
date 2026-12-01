@@ -1,1 +1,1 @@
-SELECT +6+ +++ hex(++ hex(++ hex(++ hex(++ hex(-86182)))))++++hex(1)++++++ hex(1)++ 70
+úÎUSELECT +6+ +++ hex(++ hex(++ hex(++ hex(++ hex(-86182)))))++++hex(1)++++++ hex(1)++ 70

@@ -1,1 +1,1 @@
-PRAGMA integrity_check(1);
+Знн8PRAGMA integrity_check(1);

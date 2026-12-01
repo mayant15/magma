@@ -1,2 +1,2 @@
-	PRAGMA  journal_size_limit Ãaÿ
+úÎQÇ	PRAGMA  journal_size_limit Ãaÿ
 ÿÿÿÿÿÿÿengtl(;1)(

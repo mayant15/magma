@@ -1,2 +1,2 @@
-SELECT time( rtrim(  trim(?,1)));
+úÎ"æSELECT time( rtrim(  trim(?,1)));
 i

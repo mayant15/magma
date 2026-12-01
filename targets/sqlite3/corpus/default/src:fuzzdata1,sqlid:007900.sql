@@ -1,4 +1,4 @@
-PRAGMA max_page_count = 10.0000;
+úÎ–DPRAGMA max_page_count = 10.0000;
 CREATE TABLE abc(a, b, c);
 INSERT INTO abc VALUES(1, 2, 3);
 INSERT INTO abc SELECT a||b||c, b||c||a, c||a||b FROM abc;

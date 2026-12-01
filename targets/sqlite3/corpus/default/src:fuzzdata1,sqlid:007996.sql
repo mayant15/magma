@@ -1,4 +1,4 @@
-PRAGMA mmap_size = 0;
+úÎœPRAGMA mmap_size = 0;
 PRAGMA page_size = 1024;
 PRAGMA cache_size =ALL00;
 CREATE TABLE t1(x);

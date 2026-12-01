@@ -1,1 +1,1 @@
-create table t1(ond Ÿ 7FEENCCES7FERENCES CHECK(?),"b"t);
+˙Œ›Õcreate table t1(ond Ÿ 7FEENCCES7FERENCES CHECK(?),"b"t);

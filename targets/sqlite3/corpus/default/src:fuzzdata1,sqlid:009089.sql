@@ -1,1 +1,1 @@
-SELECT time(CURRENT_TIME);
+ЗнуSELECT time(CURRENT_TIME);

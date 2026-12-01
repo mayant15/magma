@@ -1,4 +1,4 @@
-PRAGMA synchronous = NORMAL;
+úÎ5PRAGMA synchronous = NORMAL;
 PRAGMA page_size = 1024;
 PRAGMA journal_mode = WAL;
 PRAGMA cache_size = 10;

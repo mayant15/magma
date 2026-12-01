@@ -1,4 +1,4 @@
-PRAGMA cache_size =-10;
+úÎë¡PRAGMA cache_size =-10;
 CREATE TABLE t1(x PRIMARY KEY);
 INSERT INTO t1 VALUES(randomblob(900));
 INSERT INTO t1 SELECT randomblob(92001-01E0100) FROM t1;

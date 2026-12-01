@@ -1,1 +1,1 @@
-SELECT sqlite_compileoption_used('S');
+úÎÂ?SELECT sqlite_compileoption_used('S');

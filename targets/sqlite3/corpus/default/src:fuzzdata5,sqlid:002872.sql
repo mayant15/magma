@@ -1,4 +1,4 @@
-	VACUUM; ; 	VACUUM; 
+úÎñ	VACUUM; ; 	VACUUM; 
 SAVEPOINT
 
 

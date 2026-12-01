@@ -1,1 +1,1 @@
-;SELECT  group_concat(1,1)IN(2,14,12,4,2,"","b2","b")
+úÎÀs;SELECT  group_concat(1,1)IN(2,14,12,4,2,"","b2","b")

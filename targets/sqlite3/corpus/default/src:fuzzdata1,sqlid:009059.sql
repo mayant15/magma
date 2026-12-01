@@ -1,1 +1,1 @@
-SELECT strftime();
+úÎðgSELECT strftime();

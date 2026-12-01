@@ -1,1 +1,1 @@
-DETaCH- upper(:ÂCOL0)-:L
+úÎDETaCH- upper(:ÂCOL0)-:L

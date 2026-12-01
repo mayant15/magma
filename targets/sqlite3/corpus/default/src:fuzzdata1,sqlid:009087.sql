@@ -1,1 +1,1 @@
-SELECT time(CURRENT_DATE);
+úÎéSELECT time(CURRENT_DATE);

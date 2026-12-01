@@ -1,1 +1,1 @@
-SELECT quote(likely(x'000000BBBBBBBBBBBB'));
+úÎ»SELECT quote(likely(x'000000BBBBBBBBBBBB'));

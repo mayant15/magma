@@ -1,4 +1,4 @@
-CREATE TABLE t1(x, y DEFAULT(datetime('2001-00-01
+úÎžÚCREATE TABLE t1(x, y DEFAULT(datetime('2001-00-01
 
 
 

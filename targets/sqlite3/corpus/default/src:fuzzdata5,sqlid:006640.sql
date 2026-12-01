@@ -1,1 +1,1 @@
-ANALYZE;PRAGMAYZE;PRAGMA foreign_key_check
+úÎgJANALYZE;PRAGMAYZE;PRAGMA foreign_key_check

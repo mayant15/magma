@@ -1,2 +1,2 @@
-SELECT  strftime(1E1, time());
+úÎ±°SELECT  strftime(1E1, time());
 i

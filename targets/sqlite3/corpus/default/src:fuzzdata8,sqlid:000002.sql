@@ -1,4 +1,4 @@
-
+Зны≤
 --
 CREATE VIEW t3 AS
 WITH t4( t2 ,Att, Val, '' ) AS (VALUES

@@ -1,1 +1,1 @@
-SELECT likelihood(1,1)1
+úÎìYSELECT likelihood(1,1)1

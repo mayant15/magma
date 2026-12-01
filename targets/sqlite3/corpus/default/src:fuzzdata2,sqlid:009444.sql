@@ -1,3 +1,3 @@
-SELECT  strftime( 'a%Sb') nY
+úÎ}QSELECT  strftime( 'a%Sb') nY
 ;
 i

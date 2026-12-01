@@ -1,1 +1,1 @@
-DETACH main;
+úÎpÔDETACH main;

@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum=1;
+úÎ—ÙPRAGMA auto_vacuum=1;
 CREATE TABLE t1(a, b);
 CREATE INDEX i ON t1(a);
 CREATE TABLE t0(a);

@@ -1,4 +1,4 @@
-ATTACH 'file:&000?mode=memory&cache=shared' AS γγγγγγγγγγγγγγγγγγγγγγγγγγγγl;
+ϊΞπΆATTACH 'file:&000?mode=memory&cache=shared' AS γγγγγγγγγγγγγγγγγγγγγγγγγγγγl;
 PRAGMA wal_checkpoint = fγγγγγγγγγγγPRIMARYull;
 PRAGMA wal_checkpokpoint  = f››››››››››››››››››››y›€››››››››››››››››››››§›Δ›››››››››››nonanoname;
 ATTACH':memory:' AS ››››››››››››››››››››››››››››››››inmΘmJ››°›››››››››››y››››››››››››››››››wPRIMARYull;

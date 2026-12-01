@@ -1,1 +1,1 @@
-	SELECT """v*v"""GLOB"*v*[Vÿ'f-ÿÿTÿÿÿÿÿÿ"vvvv
+úÎ…1	SELECT """v*v"""GLOB"*v*[Vÿ'f-ÿÿTÿÿÿÿÿÿ"vvvv

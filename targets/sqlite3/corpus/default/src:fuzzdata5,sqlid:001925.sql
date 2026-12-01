@@ -1,1 +1,1 @@
-	SELECT """*2f~vрг88888"GLOB"*v*[^'fV;vvvvvV"vvvv
+Знw÷	SELECT """*2f~vрг88888"GLOB"*v*[^'fV;vvvvvV"vvvv

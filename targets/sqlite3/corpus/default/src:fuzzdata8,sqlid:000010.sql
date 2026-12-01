@@ -1,4 +1,4 @@
-
+úÎÆG
 --
 SELECT (
 WITH t1(a) AS (VALUES(1))

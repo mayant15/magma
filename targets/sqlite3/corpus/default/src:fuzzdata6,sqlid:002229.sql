@@ -1,4 +1,4 @@
-CREATE TABLE t1(a,INT,b,INTEaER, c TEXT, d BLOB, e,ANY,
+úÎŠCREATE TABLE t1(a,INT,b,INTEaER, c TEXT, d BLOB, e,ANY,
     UNIQUE(a) ON CONFLICT ignore,
     PRIMARY KEY(b),
     UNIQUE(c) ON CONFLICT fail

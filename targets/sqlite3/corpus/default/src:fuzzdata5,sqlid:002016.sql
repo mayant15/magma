@@ -1,1 +1,1 @@
-	SELECT """v*vLv GHOv[]][]]T"""GLOB"*v*[]]*[]T"""
+úÎ€Û	SELECT """v*vLv GHOv[]][]]T"""GLOB"*v*[]]*[]T"""

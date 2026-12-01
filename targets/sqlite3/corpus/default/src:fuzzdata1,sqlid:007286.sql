@@ -1,4 +1,4 @@
-PRAGMA cache_sspispill;
+úÎPÃPRAGMA cache_sspispill;
 PRAGMA temp.cche_spilll;
 PRAGMA temp.cche_spill;
 PRAGMA temp.cachespill;

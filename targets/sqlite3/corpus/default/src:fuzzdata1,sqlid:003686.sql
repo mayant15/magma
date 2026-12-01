@@ -1,4 +1,4 @@
-CREATE TABLE t4(a,b,c,d,e,f,g,h,i);
+˙Œ‰NCREATE TABLE t4(a,b,c,d,e,f,g,h,i);
 CREATE INDEX t4all ON t4(a,b,c,d,e,f,g,h);
 INSERT INTO t4 VALUES(1,2,3,4,5,6,7,8,9);EXPLAIN
 ANALYZE;

@@ -1,1 +1,1 @@
- SELECT 0x3C
+úÎK SELECT 0x3C

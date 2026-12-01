@@ -1,3 +1,3 @@
-PRAGMA locking_mode = exiveive;
+úÎÈ	PRAGMA locking_mode = exiveive;
 PRAGMA locking_mode;;
 PRAGMA locking_mode;

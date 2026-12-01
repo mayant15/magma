@@ -1,4 +1,4 @@
-CREATE TABLE epis0de ( i0000000e integer primary key, i00000 int0000,c00 text,c01 text,c02 text,c03 text,c04 text,c05 text,c06 text,c07 text,c08 text,c09 text,c10 text,c11 text,c12 v00char(00),c13 v00char(00),c14 text,c15 text,c16 text,c17 v00char(00),c18 text,c19 text,c20 text,c21 text,c22 text,c23 text, i00h00 int0000);
+úÎþ7CREATE TABLE epis0de ( i0000000e integer primary key, i00000 int0000,c00 text,c01 text,c02 text,c03 text,c04 text,c05 text,c06 text,c07 text,c08 text,c09 text,c10 text,c11 text,c12 v00char(00),c13 v00char(00),c14 text,c15 text,c16 text,c17 v00char(00),c18 text,c19 text,c20 text,c21 text,c22 text,c23 text, i00h00 int0000);
 INSERT INTO "epis0de" VALUES(1,?,'000','000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000','','00000000','','0000000000','00000000000000000000000000000000000','',NULL,'0000','0000000000000','','0','0','','00','00','00','0000000000000000000000000000000000000000000000000000000000000000000000000000000000','0','000000',NULL,NULL,NULL,0);
 CREATE TABLE tvsh000inkpath (i000 int0000, i00000 int0000);
 INSERT INTO "tvsh000inkpath" VALUES(0,0);

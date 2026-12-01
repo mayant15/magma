@@ -1,1 +1,1 @@
-	ANALYZE TEMP	 	; 	; 	VACUUM; ATTACH H| C|''AS ÿÿÿÿÿQu
+úÎb	ANALYZE TEMP	 	; 	; 	VACUUM; ATTACH H| C|''AS ÿÿÿÿÿQu

@@ -1,2 +1,2 @@
-SELECT  strftime(121, time(), time());
+úÎt^SELECT  strftime(121, time(), time());
 i

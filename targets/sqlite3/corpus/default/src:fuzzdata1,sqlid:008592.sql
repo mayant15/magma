@@ -1,1 +1,1 @@
-SELECT CAST(zeroblob(100) AS BLOB);
+úÎ¬¿SELECT CAST(zeroblob(100) AS BLOB);

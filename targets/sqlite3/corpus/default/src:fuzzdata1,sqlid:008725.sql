@@ -1,1 +1,1 @@
-SELECT b FROM t0 WHERE a NOT IN tb;
+úÎ•ÞSELECT b FROM t0 WHERE a NOT IN tb;

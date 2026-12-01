@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum= incremental;
+úÎg:PRAGMA auto_vacuum= incremental;
 PRAGMA page_size = 1000;
 CREATE TABLE t1(a INTEGER PRIMARY KEY, b);
 INSERT INTO t1 VALUES($511,randomblob(2500));

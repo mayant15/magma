@@ -1,1 +1,1 @@
-SELECT quote(likely(x''));
+úÎõSELECT quote(likely(x''));

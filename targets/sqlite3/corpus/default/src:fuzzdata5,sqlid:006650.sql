@@ -1,1 +1,1 @@
-ANALYZE;PRAGMA encoding=PRAGMA encoding
+úÎ8ÔANALYZE;PRAGMA encoding=PRAGMA encoding

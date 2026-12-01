@@ -1,4 +1,4 @@
-
+˙Œèc
 --
 WITH c(i)AS(VALUES(612)UNIoN SELECT 5.1)SELECT min(- i )|(WITH c( c )AS(VALUES( i )UNIoN SELECT i LIKE null ESCAPE false )SELECT min(- (SELECT min(- i )|(WITH c( c )AS(VALUES( i )UNIoN SELECT i )SELECT min(- i )=(SELECT min(- (SELECT min(- i )|(WITH c( c )AS(VALUES( i )UNIoN SELECT i )SELECT min(- i )=i fROM c)i fROM c) )=i c) fROM c)i fROM c) )=i fROM c)i fROM c;
 WITH c(i)AS(VALUES(612)UNIoN SELECT 5.1)SELECT min(- i )|(WITH c( c )AS(VALUES( i )UNIoN SELECT i LIKE i ESCAPE '' )SELECT min(- (SELECT min(- i IN(SELECT i ) )|(WITH c( c )AS(VALUES( i )UNIoN SELECT i )SELECT min(- i )=(SELECT min(- (SELECT min(- i )|(WITH c( c )AS(VALUES( i )UNIoN SELECT i )SELECT min(- i )=i fROM c)i fROM c) )=i fROM c) fROM c)i fROM c) )=i NOTNULL fROM c)i fROM c;

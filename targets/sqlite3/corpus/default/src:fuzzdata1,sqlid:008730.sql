@@ -1,1 +1,1 @@
-SELECT coalesce(instr(NULL, (1)), 9,0);
+úÎ4'SELECT coalesce(instr(NULL, (1)), 9,0);

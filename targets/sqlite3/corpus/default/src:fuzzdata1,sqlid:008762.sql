@@ -1,1 +1,1 @@
-SELECT likelihood(NULL,20.5);
+úÎ¢SELECT likelihood(NULL,20.5);

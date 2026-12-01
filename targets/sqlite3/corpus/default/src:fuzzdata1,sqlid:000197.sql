@@ -1,4 +1,4 @@
-ATTACH''AS nooname;
+úÎÕIATTACH''AS nooname;
 ATTACH':ry:' AS ÿÿnaname;
 ATTACH':memory:' AS ÿÿoname;
 ATTACH':memory:' AS ÿÿnanamname;

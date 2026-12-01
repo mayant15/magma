@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum = in1000;
+úÎ“LPRAGMA auto_vacuum = in1000;
 PRAGMA jouracuum;
 
 PRAGMA incrementalize = 200;

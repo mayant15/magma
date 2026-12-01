@@ -1,4 +1,4 @@
-CREATE TABLE t01(x, y);
+úÎB6CREATE TABLE t01(x, y);
 CREATE TABLE t02(x, y);
 CREATE VIEW v0 as
 SELECT x, y FROM t01

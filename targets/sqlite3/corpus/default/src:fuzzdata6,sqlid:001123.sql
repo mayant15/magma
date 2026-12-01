@@ -1,4 +1,4 @@
-CREATE TABLE t1(
+úÎS¨CREATE TABLE t1(
   a INT,
   b INT UNIQUE,
   c INT DEFAULT+2 days

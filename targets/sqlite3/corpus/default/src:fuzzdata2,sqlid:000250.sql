@@ -1,2 +1,2 @@
-PRAGMA auto_vacuum=NONE;
+úÎô°PRAGMA auto_vacuum=NONE;
 VACUUM;

@@ -1,1 +1,1 @@
-PRAGMA compile_options;
+úÎ«\PRAGMA compile_options;

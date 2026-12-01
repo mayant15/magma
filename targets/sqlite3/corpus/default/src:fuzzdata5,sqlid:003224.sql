@@ -1,1 +1,1 @@
- PRAGMA mmap_size journal_s decimal(1,1)ize_timilL;
+úÎ8y PRAGMA mmap_size journal_s decimal(1,1)ize_timilL;

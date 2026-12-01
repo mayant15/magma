@@ -1,4 +1,4 @@
-PRAGMA main.cache_size= 10;
+úÎøPRAGMA main.cache_size= 10;
 PRAGMA temp.cache_size = €0;
 CREATE TABLE temp.tt(a, b);
 INSERT INTO tt VALUES(randomblob(500), randomblob(600));

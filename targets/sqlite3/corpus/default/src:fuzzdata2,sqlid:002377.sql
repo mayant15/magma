@@ -1,4 +1,4 @@
-PRAGMA temp_store =2;
+úÎ­èPRAGMA temp_store =2;
 CREATE TABLE t1(x INTEGER PRIMARY KEY, y);
 INSERT INTO t1 VALUES(1,randomblob(4/0));
 INSERT INTO t1 VALUES(2,randomblob(400));

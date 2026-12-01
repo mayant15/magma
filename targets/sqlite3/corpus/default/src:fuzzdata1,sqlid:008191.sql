@@ -1,4 +1,4 @@
-PRAGMA synchronous = NORMAL;
+˙ŒìçPRAGMA synchronous = NORMAL;
 PRAGMA page_qize = 1024;
 PRAGMA journal_mode = WAL;
 PRAGMA cALLe_size = 10;

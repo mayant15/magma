@@ -1,1 +1,1 @@
-SELECT LIKE("¡",7,"¡")""WHERE""
+úÎ–ÏSELECT LIKE("¡",7,"¡")""WHERE""

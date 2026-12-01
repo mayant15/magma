@@ -1,4 +1,4 @@
-PRAGMA page_size=512;
+úÎ±þPRAGMA page_size=512;
 CREATE TABLE t1(x INTEGER PRIMARY KEY, y);
 INSERT INTO t1 VALUES(9,randomblob(400));
 INSERT INTO t1 VALUES(2,randomblob(400));

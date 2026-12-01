@@ -1,4 +1,5 @@
-CREATE TABLE t0(a);
+úÎ
+?CREATE TABLE t0(a);
 INSERT INTO t0 VALUES( -1);
 SELECT a< CAST(a AS clob000)< CAST(a AS clob000) FROM t0;
  FROM 

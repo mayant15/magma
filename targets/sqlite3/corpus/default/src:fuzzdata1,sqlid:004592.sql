@@ -1,4 +1,4 @@
-CREATE TABLE x(a,b);
+úÎ,CREATE TABLE x(a,b);
 CREATE VIEW y AS
 SELECT x2.b AS p, x2.b AS q FROM x AS x1, x AS x2 LIMIT likely(1);
 CREATE VIEW z AS

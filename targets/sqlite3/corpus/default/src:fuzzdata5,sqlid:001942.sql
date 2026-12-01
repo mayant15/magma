@@ -1,1 +1,1 @@
-	SELECT """*vvf1.82ÇÇ‡Ï87"""GLOB"*v*ÇÇ‡Ï87""[ÿ"vvvv
+úÎ=	SELECT """*vvf1.82ÇÇ‡Ï87"""GLOB"*v*ÇÇ‡Ï87""[ÿ"vvvv

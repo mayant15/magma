@@ -1,4 +1,4 @@
-CREATE TABLE t1(a,b,c);
+úÎê€CREATE TABLE t1(a,b,c);
 INSERT INTO t1(a,b,c)
 VALUES(1,2,3),(7,8,9),(4,5,6),(10,1,10),(4,8,10),(1,10,100);
 CREATE INDEX t1a ON t1(a);

@@ -1,1 +1,1 @@
-	SELECT instr(25,- julianday(1))""WHERE""&""*""
+úÎh3	SELECT instr(25,- julianday(1))""WHERE""&""*""

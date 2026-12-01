@@ -1,1 +1,1 @@
-	PRAGMA page_count	; PRAGMA page_count	; 	VACUUM	SELEC
+úÎ¦Ô	PRAGMA page_count	; PRAGMA page_count	; 	VACUUM	SELEC

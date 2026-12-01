@@ -1,1 +1,1 @@
-PRAGMA database_list;
+úÎ€øPRAGMA database_list;

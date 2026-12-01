@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum=INCREMENTAL;
+úÎ>¹PRAGMA auto_vacuum=INCREMENTAL;
 PRAGMA page_size=0000;
 PRAGMA cache_size=00;
 CREATE TABLE t0(x);

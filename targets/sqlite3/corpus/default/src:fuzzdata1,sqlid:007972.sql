@@ -1,4 +1,4 @@
-PRAGMA max_page_count = 1000000;
+˙Œ˜èPRAGMA max_page_count = 1000000;
 CREATE TABLE abc(a, b, c);
 INSERT INTO abc VALUES(1, 2, 3);
 INSERT INTO abc SELECT a||b||c, b||c||a, random()FROM abc;

@@ -1,1 +1,1 @@
-SELECT +NOT++:V++NOT++++++:V++NOT++++++:V++++70,71
+úÎÓðSELECT +NOT++:V++NOT++++++:V++NOT++++++:V++++70,71

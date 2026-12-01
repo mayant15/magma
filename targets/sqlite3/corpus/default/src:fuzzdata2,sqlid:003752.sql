@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum = incremental;
+úÎºfPRAGMA auto_vacuum = incremental;
 PRAGMA page_size=1000;
 PRAGMA auto_vace = WAL;
 PRAGMA cache_size = 10;

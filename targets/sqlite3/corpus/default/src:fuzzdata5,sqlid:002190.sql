@@ -1,1 +1,1 @@
-	SELECT @1&""""""OR""OR""OR""OR"AT‡å"
+˙Œx‹	SELECT @1&""""""OR""OR""OR""OR"AT‡å"

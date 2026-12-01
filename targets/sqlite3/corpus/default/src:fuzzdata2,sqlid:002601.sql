@@ -1,4 +1,4 @@
-CREATE TABLE t0e01(a INTEGER PRIMARY KEY, b) WITHOUT rowid;
+(6CREATE TABLE t0e01(a INTEGER PRIMARY KEY, b) WITHOUT rowid;
 CREATE UNIQUE INDEX i0000 ON t0e01(a,A);REPLACE INTO t0e01 VALUES(100,.00);
 CREATE TABLE t0e02(w, x,');
 store =21;PRAGMA temp_s北睗北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北北煴北眅02(w, x,');

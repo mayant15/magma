@@ -1,4 +1,4 @@
-CREATE TABLE t6(
+úÎS²CREATE TABLE t6(
   a INT UNIQUE ON CONFLICT fail,
   b,INT,UNI a,bON CONFLICT rep,ace,
   c INT UNIQ a,bN CONFLICT fail,

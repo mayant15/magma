@@ -1,1 +1,1 @@
-SELECT printf('%f0000%d',5000000e101);
+úÎpySELECT printf('%f0000%d',5000000e101);

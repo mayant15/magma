@@ -1,1 +1,1 @@
-ANALYZE temp. [a]
+úÎ‹_ANALYZE temp. [a]

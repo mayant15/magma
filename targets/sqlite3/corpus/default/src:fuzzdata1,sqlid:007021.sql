@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum = incremental;
+ЗноPRAGMA auto_vacuum = incremental;
 PRAGMA page_size=1000;
 PRAGMA journal_mode=off;
 CREATE TABLE t1(a, b);

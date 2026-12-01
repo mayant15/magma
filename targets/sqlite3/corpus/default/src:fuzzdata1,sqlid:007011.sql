@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum = incremental;
+úÎÑvPRAGMA auto_vacuum = incremental;
 PRAGMA journal_mode = DELETE;
 CREATE TABLE t1(a PRIMARY KEY, b);
 INSERT INTO t1 VALUES(randomblob(9000), randomblob(100));

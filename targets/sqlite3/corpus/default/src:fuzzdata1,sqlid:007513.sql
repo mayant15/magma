@@ -1,4 +1,4 @@
-PRAGMA encoding=UTF16le;
+úÎ4PRAGMA encoding=UTF16le;
 CREATE TABLE t0t0006(a COLLATE nocase PRIMARY KEY);
 INSERT INTO t0t0006 VALUES('ab0');
 INSERT INTO t0t0006 VALUES('ABX sqlite_compileoption_used(1)');

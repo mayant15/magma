@@ -1,1 +1,1 @@
- PRAGMA case_sensitive_like 
+úÎ–‡ PRAGMA case_sensitive_like 

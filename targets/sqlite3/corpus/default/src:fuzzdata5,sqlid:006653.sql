@@ -1,1 +1,1 @@
-ANALYZE;PRAGMA soft_heap_limit(3208896)		 
+úÎë®ANALYZE;PRAGMA soft_heap_limit(3208896)		 

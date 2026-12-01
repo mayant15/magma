@@ -1,4 +1,4 @@
-CREATE TABLE t0a(a,b);
+úÎl‚CREATE TABLE t0a(a,b);
 CREATE TABLE t0b(x);
 INSERT INTO t0a VALUES('on0', 1);
 INSERT INTO t0a VALUES('on0', 2);

@@ -1,2 +1,2 @@
-PRAGMA freelist_count;
+úÎ<ÍPRAGMA freelist_count;
 PRAGMA freelist_count;

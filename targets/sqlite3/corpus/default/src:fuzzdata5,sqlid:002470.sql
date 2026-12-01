@@ -1,1 +1,1 @@
-	SELECT instr(1,6>= hex(1))""WHERE""=""+""&""+""&""*""
+úÎ¡þ	SELECT instr(1,6>= hex(1))""WHERE""=""+""&""+""&""*""

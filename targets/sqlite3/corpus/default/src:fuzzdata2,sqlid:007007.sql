@@ -1,4 +1,4 @@
-ATTACH''AS noname;
+úÎ•3ATTACH''AS noname;
 ATTACH':memory:' AS inm;
 
 ATTACH':memory:' AS mem;

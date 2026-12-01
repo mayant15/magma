@@ -1,1 +1,1 @@
-CREATE VIEW a00.v0 AS SELECT#ê:memory:;
+úÎ1CREATE VIEW a00.v0 AS SELECT#ê:memory:;

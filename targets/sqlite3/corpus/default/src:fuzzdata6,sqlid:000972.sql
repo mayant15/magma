@@ -1,4 +1,4 @@
-CREATE TABLE s±(
+úÎ1ˆCREATE TABLE s±(
   a INT,
   b INT UNIQUE,
   c INT DEFAULT 0,

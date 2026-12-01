@@ -1,4 +1,4 @@
-CREATE TABLE x(i0 integer prymary key, a TEXT NULL);
+úÎMàCREATE TABLE x(i0 integer prymary key, a TEXT NULL);
 INSERT INTO x (a) VALUES ('00');
 CREATE TABLE tempx(i0 integer primary key, a TEXT NULL);
 INSERT INTO tempx (a) VALUES ('0');

@@ -1,4 +1,4 @@
-CREATE TABLE test(c0l0 TEXT PRIMARY KEY);
+úÎ¶‡CREATE TABLE test(c0l0 TEXT PRIMARY KEY);
 INSERT INTO test(c0l0)values('a');
 INSERT INTO test(c0l0)values('b');
 INSERT INTO test(c0l0)values('c');

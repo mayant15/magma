@@ -1,4 +1,4 @@
-Ž
+úÎv*Ž
   CREATE TABLE t1(
     a INTEGER PRIMARY KEY ON CONFLICT REPLACE, b b(1)UNIQUE);
 /* eTSELDCSÿro|!e bcdQa.*/

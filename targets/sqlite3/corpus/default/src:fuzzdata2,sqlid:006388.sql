@@ -1,4 +1,4 @@
-create table 1(one smailint);create table t1(one smal);
+úÎŠocreate table 1(one smailint);create table t1(one smal);
 select+ min(DISTINCT @1444444014ÿÿ4444/444444200144444444444444);
 select+ min(DISTINCT @1444444014ÿÿ4444/444444444444444);
 select+ min(DISTINCT @1444444014ÿÿ4444/44444444200144444444444444);

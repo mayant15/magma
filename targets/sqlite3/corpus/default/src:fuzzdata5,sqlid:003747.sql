@@ -1,1 +1,1 @@
- SELECT "a"ISNULLISNULLÅSNULL
+˙ŒÛE SELECT "a"ISNULLISNULLÅSNULL

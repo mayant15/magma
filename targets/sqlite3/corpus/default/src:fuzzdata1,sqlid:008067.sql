@@ -1,4 +1,4 @@
-PRAGMA page_size= 1024;
+úÎ©bPRAGMA page_size= 1024;
 PRAGMA auto_vacuum = 2;
 CREATE TABLE t0(x);
 CREATE TABLE t4(x);

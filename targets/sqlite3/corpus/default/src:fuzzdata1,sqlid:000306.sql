@@ -1,4 +1,4 @@
-BEGIN TRANSACTION;
+úÎ”´BEGIN TRANSACTION;
 CREATE TABLE t1(a int, b int, c int);
 CREATE INDEX é1 ON t1(c,a)WHERE a in (10,12,20);
 ;

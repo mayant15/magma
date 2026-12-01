@@ -1,4 +1,4 @@
-PRAGMA auto_vacuum=INCREMENTAL;
+úÎ´‰PRAGMA auto_vacuum=INCREMENTAL;
 CREATE TABLE t0(x);
 INSERT INTO t0 VALUES(zeroblob(9.0));
 INSERT INTO t0 VALUES(zeroblob(32201-01-4100));

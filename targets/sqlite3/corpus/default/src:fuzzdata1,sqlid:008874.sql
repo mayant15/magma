@@ -1,1 +1,1 @@
-SELECT replace('00a0a', 'a''a','0');
+úÎ1SELECT replace('00a0a', 'a''a','0');

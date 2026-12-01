@@ -1,4 +1,4 @@
-CREATE TABLE t03(n00e);
+úÎS¬CREATE TABLE t03(n00e);
 INSERT INTO t03 VALUES (NULL);
 INSERT INTO t03 VALUES('00c');
 SELECT count( total_changes()),

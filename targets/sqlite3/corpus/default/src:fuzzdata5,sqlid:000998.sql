@@ -1,1 +1,1 @@
-	PRAGMA  quick_check	; 	;PRAGMA mmap_size=A;;;VACU;
+˙Œ’Ÿ	PRAGMA  quick_check	; 	;PRAGMA mmap_size=A;;;VACU;

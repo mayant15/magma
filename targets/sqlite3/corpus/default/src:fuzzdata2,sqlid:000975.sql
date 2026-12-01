@@ -1,4 +1,4 @@
-SELECT  strftime( 'a%jb') nY
+úÎMSELECT  strftime( 'a%jb') nY
 ;SELECT  strftime( 'a%jb')dnY
 ;
 i

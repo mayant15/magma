@@ -1,4 +1,4 @@
-CREATE TABLE t1(a,b,c);
+úÎ¶ÓCREATE TABLE t1(a,b,c);
 ;
 ANALYZE;
 DELETE FROM sqlite_stat1;

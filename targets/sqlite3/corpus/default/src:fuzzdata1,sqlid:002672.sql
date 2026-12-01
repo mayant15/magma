@@ -1,4 +1,4 @@
-CREATE TABLE t1(a,b);
+úÎ²CREATE TABLE t1(a,b);
 INSERT INTO t1 VALUES(1,2);
 SELeCT a, b "a","b"FROM t1
 UNION

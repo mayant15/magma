@@ -1,1 +1,1 @@
-DETACH min(),1-19
+úÎã[DETACH min(),1-19

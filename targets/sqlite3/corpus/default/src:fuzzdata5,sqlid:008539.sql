@@ -1,1 +1,1 @@
-SELECT(2,(2,0))IS(1,(2,0))""WHERE""
+úÎPšSELECT(2,(2,0))IS(1,(2,0))""WHERE""

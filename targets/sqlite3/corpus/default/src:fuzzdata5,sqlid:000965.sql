@@ -1,1 +1,1 @@
-	PRAGMA synchronous (255) in
+úÎ&	PRAGMA synchronous (255) in

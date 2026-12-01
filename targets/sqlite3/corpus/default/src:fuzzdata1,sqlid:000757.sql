@@ -1,4 +1,4 @@
-CREATE TABLE [sill0 0 0a0e](a, b, c);
+úÎCREATE TABLE [sill0 0 0a0e](a, b, c);
 CREATE INDEX 'f000€000''00000' ON [sill0 0 0a0e](a, b);
 CREATE INDEX '00:0000000000000''00000' ON [sill0 0 0a0e](c);
 INSERT INTO [sill0 0 0a0e] VALUES(1, 2, 3);

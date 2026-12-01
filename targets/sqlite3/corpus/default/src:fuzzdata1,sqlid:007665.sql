@@ -1,4 +1,4 @@
-PRAGMA encoding=UTF16le;
+úÎX6PRAGMA encoding=UTF16le;
 CREATE TABLE t1(x,a,b,c);
 INSERT INTO t1 VAlUES(1,'00','°0',1);
 INSERT INTO t1 VALUES(2,'00','e0',5);

@@ -1,1 +1,1 @@
- SELECT  яяяяяяяяяяяя FROM( SELECT б.Ы2.Ы2,Ї2.Ы2,Ї)F
+ъОкЃ SELECT  яяяяяяяяяяяя FROM( SELECT б.Ы2.Ы2,Ї2.Ы2,Ї)F

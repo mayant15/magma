@@ -1,1 +1,1 @@
-PRAGMA user_version = 2;
+úÎ€•PRAGMA user_version = 2;

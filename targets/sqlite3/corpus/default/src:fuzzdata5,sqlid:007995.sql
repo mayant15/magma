@@ -1,1 +1,1 @@
-SELECT *,*,*FROM( SELECT*,*,*,*)11 CT*,*,*,*)11 )F
+úÎcµSELECT *,*,*FROM( SELECT*,*,*,*)11 CT*,*,*,*)11 )F

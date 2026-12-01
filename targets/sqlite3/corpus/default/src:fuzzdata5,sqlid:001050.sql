@@ -1,1 +1,1 @@
-	PRAGMA auto_vacuum	= 	4;VACUUM; PRAGMA  query_only	= 	4;VACUUM; 	
+úÎòe	PRAGMA auto_vacuum	= 	4;VACUUM; PRAGMA  query_only	= 	4;VACUUM; 	

@@ -1,4 +1,4 @@
-CREATE TABLE t10(x INTEGER PRIMARY KEY, y INT, z CHAR(100));
+úÎ].CREATE TABLE t10(x INTEGER PRIMARY KEY, y INT, z CHAR(100));
 CREATE INDEX t000 ON t10(y);
 EXPLAIN QUErYPLAN
 SELECT a.x, b.x

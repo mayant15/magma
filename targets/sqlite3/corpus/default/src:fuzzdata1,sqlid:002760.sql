@@ -1,4 +1,4 @@
-CREATE TABLE t1(a,b);
+úÎÐCREATE TABLE t1(a,b);
 INSERT INTO t1 VALUES(1,2);
 SELeCT avg(1) a, b "a","b"FROM t1
 UNION

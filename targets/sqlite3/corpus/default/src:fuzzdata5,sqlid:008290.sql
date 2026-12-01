@@ -1,1 +1,1 @@
-SELECT 0x000
+úÎ@SELECT 0x000

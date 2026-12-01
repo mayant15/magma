@@ -1,1 +1,1 @@
-PRAGMA incremental_vacuum("+3");
+úÎ¢ PRAGMA incremental_vacuum("+3");

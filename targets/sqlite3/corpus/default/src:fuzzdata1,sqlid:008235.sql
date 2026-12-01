@@ -1,1 +1,1 @@
-PRAGMA temp_store_directory;
+úÎB“PRAGMA temp_store_directory;
