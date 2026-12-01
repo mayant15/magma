@@ -120,8 +120,7 @@ for i in "${!drivers[@]}"; do
     decls+="${extern_prefix}int LLVMFuzzerTestOneInput_${i}(const uint8_t *Data, size_t Size);
 "
     cases+="        case ${i}:
-            ret = LLVMFuzzerTestOneInput_${i}(remainData, remainSize);
-            break;
+            return LLVMFuzzerTestOneInput_${i}(remainData, remainSize);
 "
     indicated_names+="${base} -> ${i}
 "
@@ -136,9 +135,31 @@ offset=4
     echo "#include <stdint.h>"
     echo "#include <stddef.h>"
     echo "#include <string.h>"
+    echo "#include <unistd.h>"
+    echo
+    echo "// We build this harness with plain clang instead of afl-clang because we do not want"
+    echo "// coverage instrumentation, so macro __AFL_LEAK_CHECK is not defined. This is equivalent."
+    echo "#ifndef __AFL_LEAK_CHECK"
+    echo "#include <sanitizer/lsan_interface.h>"
+    echo "#define __AFL_LEAK_CHECK() { if (__lsan_do_recoverable_leak_check() > 0) _exit(23); }"
+    echo "#endif"
     echo
     echo "// Declarations of all merged LLVMFuzzerTestOneInput functions"
     printf '%s' "$decls"
+    echo
+    echo "// Dispatch lives in its own noinline frame so it is fully unwound"
+    echo "// (locals and call-saved registers reclaimed) before the leak check"
+    echo "// below runs; otherwise conservative stack scanning can see stale"
+    echo "// pointers from this frame and mask a leak until a later, unrelated"
+    echo "// run finally overwrites them -- reporting it as a false positive"
+    echo "// against the wrong input."
+    echo "static __attribute__((noinline)) int dispatch_driver(unsigned int driverIndex, const uint8_t *remainData, size_t remainSize) {"
+    echo "    switch (driverIndex % ${driver_count}) {"
+    printf '%s' "$cases"
+    echo "        default:"
+    echo "            return 0;"
+    echo "    }"
+    echo "}"
     echo
     echo "${extern_prefix}int LLVMFuzzerTestOneInput(const uint8_t *Data, size_t Size) {"
     echo "    // Driver selector"
@@ -154,12 +175,8 @@ offset=4
     echo "        return 0;"
     echo "    }"
     echo
-    echo "    int ret = 0;"
-    echo "    switch (driverIndex % ${driver_count}) {"
-    printf '%s' "$cases"
-    echo "        default:"
-    echo "            return 0;"
-    echo "    }"
+    echo "    int ret = dispatch_driver(driverIndex, remainData, remainSize);"
+    echo
     echo "    __AFL_LEAK_CHECK();"
     echo "    return ret;"
     echo "}"
