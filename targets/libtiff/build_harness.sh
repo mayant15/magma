@@ -53,10 +53,26 @@ if [ ! -z "$HARNESSES" ]; then
 			  ;;
 	  esac
 
+	  OBJS=("$OUT/$NAME.o")
 	  $COMPILE_CC $COMPILE_FLAGS -I"$WORK/include" \
 		  -I"$HARNESS_DIR" \
 		  -c $HARNESS -o "$OUT/$NAME.o"
-		$LINK_CC "$OUT/$NAME.o" -o "$OUT/$NAME" \
+
+	  # Merged harness (see scripts/merge.sh): compile and link each driver
+	  # in $HARNESS_DIR/$NAME/ alongside the entry point.
+	  if [ -d "$HARNESS_DIR/$NAME" ]; then
+	    for DRIVER in "$HARNESS_DIR/$NAME"/*.c "$HARNESS_DIR/$NAME"/*.cc "$HARNESS_DIR/$NAME"/*.cpp; do
+	      [ -e "$DRIVER" ] || continue
+	      DEXT="${DRIVER##*.}"
+	      DNAME=$(basename "$DRIVER" ".$DEXT")
+	      $COMPILE_CC $COMPILE_FLAGS -I"$WORK/include" \
+		      -I"$HARNESS_DIR" \
+		      -c "$DRIVER" -o "$OUT/${NAME}_${DNAME}.o"
+	      OBJS+=("$OUT/${NAME}_${DNAME}.o")
+	    done
+	  fi
+
+		$LINK_CC "${OBJS[@]}" -o "$OUT/$NAME" \
 			-Wl,--whole-archive \
 			$WORK/lib/libtiffxx.a $WORK/lib/libtiff.a \
 			-Wl,--no-whole-archive \

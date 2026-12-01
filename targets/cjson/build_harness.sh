@@ -36,8 +36,21 @@ if [ ! -z "$HARNESSES" ]; then
   echo "Building custom harnesses"
   for HARNESS in $HARNESS_DIR/*.c; do
     NAME=$(basename $HARNESS .c)
+    OBJS=("$OUT/$NAME.o")
     $RAW_CC -I"$TARGET/repo" -c $HARNESS -o "$OUT/$NAME.o"
-    $CC "$OUT/$NAME.o" -o "$OUT/$NAME" \
+
+    # Merged harness (see scripts/merge.sh): compile and link each driver
+    # in $HARNESS_DIR/$NAME/ alongside the entry point.
+    if [ -d "$HARNESS_DIR/$NAME" ]; then
+      for DRIVER in "$HARNESS_DIR/$NAME"/*.c; do
+        [ -e "$DRIVER" ] || continue
+        DNAME=$(basename "$DRIVER" .c)
+        $RAW_CC -I"$TARGET/repo" -c "$DRIVER" -o "$OUT/${NAME}_${DNAME}.o"
+        OBJS+=("$OUT/${NAME}_${DNAME}.o")
+      done
+    fi
+
+    $CC "${OBJS[@]}" -o "$OUT/$NAME" \
 	    -Wl,--whole-archive "$OUT/libcjson.a" -Wl,--no-whole-archive \
 	    $LDFLAGS $LIBS
   done
