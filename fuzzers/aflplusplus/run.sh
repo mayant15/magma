@@ -26,6 +26,9 @@ export AFL_NO_UI=1
 export AFL_MAP_SIZE=256000
 export AFL_DRIVER_DONT_DEFER=1
 
+export AFL_USE_ASAN=1
+export AFL_USE_UBSAN=1
+
 sleep $SLEEP_TIME
 "$FUZZER/repo/afl-fuzz" -i "$SEEDS" -o "$SHARED/findings" \
     "${flag_cmplog[@]}" -d \
