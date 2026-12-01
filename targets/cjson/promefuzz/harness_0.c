@@ -86,74 +86,110 @@ int LLVMFuzzerTestOneInput(const uint8_t *Data, size_t Size) {
         return 0;
     }
 
+    int ret = 0;
     switch (driverIndex % 33) {
         case 0:
-            return LLVMFuzzerTestOneInput_0(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_0(remainData, remainSize);
+            break;
         case 1:
-            return LLVMFuzzerTestOneInput_1(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_1(remainData, remainSize);
+            break;
         case 2:
-            return LLVMFuzzerTestOneInput_2(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_2(remainData, remainSize);
+            break;
         case 3:
-            return LLVMFuzzerTestOneInput_3(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_3(remainData, remainSize);
+            break;
         case 4:
-            return LLVMFuzzerTestOneInput_4(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_4(remainData, remainSize);
+            break;
         case 5:
-            return LLVMFuzzerTestOneInput_5(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_5(remainData, remainSize);
+            break;
         case 6:
-            return LLVMFuzzerTestOneInput_6(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_6(remainData, remainSize);
+            break;
         case 7:
-            return LLVMFuzzerTestOneInput_7(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_7(remainData, remainSize);
+            break;
         case 8:
-            return LLVMFuzzerTestOneInput_8(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_8(remainData, remainSize);
+            break;
         case 9:
-            return LLVMFuzzerTestOneInput_9(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_9(remainData, remainSize);
+            break;
         case 10:
-            return LLVMFuzzerTestOneInput_10(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_10(remainData, remainSize);
+            break;
         case 11:
-            return LLVMFuzzerTestOneInput_11(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_11(remainData, remainSize);
+            break;
         case 12:
-            return LLVMFuzzerTestOneInput_12(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_12(remainData, remainSize);
+            break;
         case 13:
-            return LLVMFuzzerTestOneInput_13(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_13(remainData, remainSize);
+            break;
         case 14:
-            return LLVMFuzzerTestOneInput_14(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_14(remainData, remainSize);
+            break;
         case 15:
-            return LLVMFuzzerTestOneInput_15(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_15(remainData, remainSize);
+            break;
         case 16:
-            return LLVMFuzzerTestOneInput_16(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_16(remainData, remainSize);
+            break;
         case 17:
-            return LLVMFuzzerTestOneInput_17(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_17(remainData, remainSize);
+            break;
         case 18:
-            return LLVMFuzzerTestOneInput_18(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_18(remainData, remainSize);
+            break;
         case 19:
-            return LLVMFuzzerTestOneInput_19(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_19(remainData, remainSize);
+            break;
         case 20:
-            return LLVMFuzzerTestOneInput_20(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_20(remainData, remainSize);
+            break;
         case 21:
-            return LLVMFuzzerTestOneInput_21(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_21(remainData, remainSize);
+            break;
         case 22:
-            return LLVMFuzzerTestOneInput_22(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_22(remainData, remainSize);
+            break;
         case 23:
-            return LLVMFuzzerTestOneInput_23(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_23(remainData, remainSize);
+            break;
         case 24:
-            return LLVMFuzzerTestOneInput_24(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_24(remainData, remainSize);
+            break;
         case 25:
-            return LLVMFuzzerTestOneInput_25(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_25(remainData, remainSize);
+            break;
         case 26:
-            return LLVMFuzzerTestOneInput_26(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_26(remainData, remainSize);
+            break;
         case 27:
-            return LLVMFuzzerTestOneInput_27(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_27(remainData, remainSize);
+            break;
         case 28:
-            return LLVMFuzzerTestOneInput_28(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_28(remainData, remainSize);
+            break;
         case 29:
-            return LLVMFuzzerTestOneInput_29(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_29(remainData, remainSize);
+            break;
         case 30:
-            return LLVMFuzzerTestOneInput_30(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_30(remainData, remainSize);
+            break;
         case 31:
-            return LLVMFuzzerTestOneInput_31(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_31(remainData, remainSize);
+            break;
         case 32:
-            return LLVMFuzzerTestOneInput_32(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_32(remainData, remainSize);
+            break;
         default:
             return 0;
     }
+    __AFL_LEAK_CHECK();
+    return ret;
 }

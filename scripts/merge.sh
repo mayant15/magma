@@ -120,7 +120,8 @@ for i in "${!drivers[@]}"; do
     decls+="${extern_prefix}int LLVMFuzzerTestOneInput_${i}(const uint8_t *Data, size_t Size);
 "
     cases+="        case ${i}:
-            return LLVMFuzzerTestOneInput_${i}(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_${i}(remainData, remainSize);
+            break;
 "
     indicated_names+="${base} -> ${i}
 "
@@ -153,11 +154,14 @@ offset=4
     echo "        return 0;"
     echo "    }"
     echo
+    echo "    int ret = 0;"
     echo "    switch (driverIndex % ${driver_count}) {"
     printf '%s' "$cases"
     echo "        default:"
     echo "            return 0;"
     echo "    }"
+    echo "    __AFL_LEAK_CHECK();"
+    echo "    return ret;"
     echo "}"
 } > "$entry_file"
 

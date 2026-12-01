@@ -26,14 +26,20 @@ int LLVMFuzzerTestOneInput(const uint8_t *Data, size_t Size) {
         return 0;
     }
 
+    int ret = 0;
     switch (driverIndex % 3) {
         case 0:
-            return LLVMFuzzerTestOneInput_0(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_0(remainData, remainSize);
+            break;
         case 1:
-            return LLVMFuzzerTestOneInput_1(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_1(remainData, remainSize);
+            break;
         case 2:
-            return LLVMFuzzerTestOneInput_2(remainData, remainSize);
+            ret = LLVMFuzzerTestOneInput_2(remainData, remainSize);
+            break;
         default:
             return 0;
     }
+    __AFL_LEAK_CHECK();
+    return ret;
 }

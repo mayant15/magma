@@ -28,7 +28,7 @@ export AFL_DRIVER_DONT_DEFER=1
 
 export AFL_USE_ASAN=1
 export AFL_USE_UBSAN=1
-export AFL_FUZZER_LOOPCOUNT=1 # restart after each input even in persistent mode
+export AFL_USE_LSAN=1
 
 sleep $SLEEP_TIME
 "$FUZZER/repo/afl-fuzz" -i "$SEEDS" -o "$SHARED/findings" \
