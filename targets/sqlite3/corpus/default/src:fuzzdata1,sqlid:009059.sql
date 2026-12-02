@@ -1,0 +1,1 @@
+úÎðgSELECT strftime();

@@ -1,0 +1,1 @@
+úÎ4SELECT LEFT

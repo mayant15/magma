@@ -1,0 +1,2 @@
+úÎ©CREATE TRIGGER t01 AFTER UPDATE ON sqlite_master BEGIN
+0

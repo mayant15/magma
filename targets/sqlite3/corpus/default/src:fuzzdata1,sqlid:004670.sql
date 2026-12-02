@@ -1,0 +1,2 @@
+úÎtCREATE TABLE ô00b AS SELECT 41,1,1)',  6';
+zELECI *RELHCI * FRFM t00b;

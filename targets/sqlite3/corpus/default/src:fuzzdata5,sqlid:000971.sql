@@ -1,0 +1,1 @@
+ъОт	PRAGMA short_column_names(Е);VACUUM;;VACUUM;;;;;

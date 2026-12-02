@@ -1,0 +1,2 @@
+úÎLµCREATE TABLE t0(c DEFAULT '000');
+PRAGMA INDEX_info(t0);

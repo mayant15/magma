@@ -1,0 +1,3 @@
+úÎþÄWITH i(x) AS ( VALUES(1) UNION ALL SELECT total(1) i LIMIT-5)
+SELECT ( VALUES(1) UNION ALL SELECT total(1) i LIMIT-5)
+ x FROM i;

@@ -1,0 +1,1 @@
+úÎ–ÏSELECT LIKE("¡",7,"¡")""WHERE""

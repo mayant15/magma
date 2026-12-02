@@ -20,6 +20,10 @@ export LIBS="$LIBS -lc++ -lc++abi -lm"
 # AFL++'s driver is compiled against libc++
 export CXXFLAGS="$CXXFLAGS -stdlib=libc++"
 
+export AFL_USE_ASAN=1
+export AFL_USE_UBSAN=1
+export AFL_USE_LSAN=1
+
 # Build the AFL-only instrumented version
 (
     export OUT="$OUT/afl"

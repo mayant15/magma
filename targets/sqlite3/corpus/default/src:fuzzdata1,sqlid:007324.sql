@@ -1,0 +1,2 @@
+úÎ>PRAGMA encoding = 'UTF-16';
+CREATE VIRTUAL TABLE AS€ÿÿÿ USING fts3;VACUUM VAL
