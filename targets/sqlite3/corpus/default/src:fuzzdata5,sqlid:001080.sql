@@ -1,0 +1,1 @@
+úÎ/Ê	PRAGMA freelist_count ( EPLAIN$)

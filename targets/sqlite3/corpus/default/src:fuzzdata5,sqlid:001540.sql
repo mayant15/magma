@@ -1,0 +1,1 @@
+úÎ	SELECT  time(0,"start of A")""WHERE""&"*+""*""&""&""+"*""

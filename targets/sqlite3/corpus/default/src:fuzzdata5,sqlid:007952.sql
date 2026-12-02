@@ -1,0 +1,1 @@
+úÎ1SELECT  sum(1)NOT	NULL(()

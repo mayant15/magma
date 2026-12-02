@@ -1,0 +1,1 @@
+úÎŠ SELECT "CCOLUMNa"LIMIT -188-18888OFFSET-17

@@ -1,0 +1,4 @@
+úÎsîSELECT CAST ((0) AS _EALA119AINone COTe CONSTRAINone CRNSTRAI6T
+
+floa);
+s

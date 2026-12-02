@@ -1,0 +1,1 @@
+úÎ8'	SELECT ""AND""*""COLLATE""IS""IS""IS""W

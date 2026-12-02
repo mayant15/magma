@@ -1,0 +1,4 @@
+úÎvÓCREATE VIRTUAL TABLE rt USING rtree(i0, x0, x2);
+INSERT INTO rt VALUES(1, 2 ,2);
+INSERT INTO rt VALUES(1, 2 ,?);
+SELt;

@@ -1,0 +1,2 @@
+úÎ¶ŸCREATE VIRTUAL TABLE a.b USING fts4;
+INS

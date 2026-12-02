@@ -1,0 +1,1 @@
+úÎéSELECT time(CURRENT_DATE);

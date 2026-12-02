@@ -1,0 +1,1 @@
+úÎpySELECT printf('%f0000%d',5000000e101);

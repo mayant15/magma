@@ -1,0 +1,1 @@
+úÎóE SELECT "a"ISNULLISNULLSNULL
