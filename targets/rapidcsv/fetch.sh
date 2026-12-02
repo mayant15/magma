@@ -1,4 +1,5 @@
 #!/bin/bash
+# AI use disclosure: this file was created/edited by Claude Sonnet 5.5 (Anthropic), via the Claude Code agent harness (Claude Agent SDK).
 
 ##
 # Pre-requirements:

@@ -1,3 +1,4 @@
+// AI use disclosure: this file was created/edited by Claude Sonnet 5.5 (Anthropic), via the Claude Code agent harness (Claude Agent SDK).
 // libFuzzer-style harness for rapidcsv, driven by AFL++ (libAFLDriver.a).
 //
 // The first two input bytes select the parser configuration, the remainder is

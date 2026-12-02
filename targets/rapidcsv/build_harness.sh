@@ -1,4 +1,5 @@
 #!/bin/bash
+# AI use disclosure: this file was created/edited by Claude Sonnet 5.5 (Anthropic), via the Claude Code agent harness (Claude Agent SDK).
 set -e
 
 ##
@@ -14,30 +15,33 @@ if [ ! -d "$TARGET/repo" ]; then
     exit 1
 fi
 
-if [ -z "$HARNESSES" ]; then
-    echo "Harness missing"
-    exit 1
-fi
+cd "$TARGET/repo"
 
-HARNESS_DIR="$TARGET/$HARNESSES"
-if [ ! -d "$HARNESS_DIR" ]; then
-    echo "harness directory $HARNESS_DIR does not exist."
-    exit 1
-fi
+WORK="$TARGET/temp"
 
 export AFL_DEBUG=1
 
-echo "Building custom harnesses"
-for HARNESS in "$HARNESS_DIR"/*.cc "$HARNESS_DIR"/*.cpp; do
-    [ -e "$HARNESS" ] || continue   # skip if a glob pattern matched nothing
+if [ ! -z "$HARNESSES" ]; then
+  HARNESS_DIR="$TARGET/$HARNESSES"
 
-    EXT="${HARNESS##*.}"
-    NAME=$(basename "$HARNESS" ".$EXT")
+  if [ ! -d "$HARNESS_DIR" ]; then
+    echo "harness directory $HARNESS_DIR does not exist."
+    exit 1
+  fi
 
-    # rapidcsv is header-only, so (unlike the other targets) the harness is
-    # compiled with the instrumenting compiler: that is what instruments the
-    # library code.
-    $CXX $CXXFLAGS -std=c++11 -I"$TARGET/repo/src" \
-        -c "$HARNESS" -o "$OUT/$NAME.o"
-    $CXX "$OUT/$NAME.o" -o "$OUT/$NAME" $LDFLAGS $LIBS
-done
+  echo "Building custom harnesses"
+  for HARNESS in $HARNESS_DIR/*.cc; do
+    NAME=$(basename $HARNESS .cc)
+    # Unlike cjson, there is no library archive to link: rapidcsv is
+    # header-only, so the harness is compiled with the instrumenting $CXX
+    # (otherwise none of the library code would be instrumented).
+    $CXX $CXXFLAGS -std=c++11 -I"$WORK/include" \
+	    -c $HARNESS -o "$OUT/$NAME.o"
+    $CXX "$OUT/$NAME.o" -o "$OUT/$NAME" \
+	    $LDFLAGS $LIBS
+  done
+
+else
+  echo "Harness missing"
+  exit 1
+fi
