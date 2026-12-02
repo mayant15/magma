@@ -42,6 +42,7 @@ This is so we don't have to duplicate seeds N times for all N harnesses we might
 |libpng|DONE|
 |sqlite3|DONE|
 |libtiff|DONE|
+|rapidcsv|DONE|
 |libaom|in-progress|
 |...|...|
 
