@@ -1,4 +1,5 @@
 #!/bin/bash
+# AI use disclosure: created with Claude Code (Anthropic CLI agent harness) using the Claude Sonnet 5.5 model.
 
 ##
 # Pre-requirements:

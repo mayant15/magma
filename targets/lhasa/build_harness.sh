@@ -1,4 +1,5 @@
 #!/bin/bash
+# AI use disclosure: created/edited with Claude Code (Anthropic's CLI agent harness) using the Claude Sonnet 5.5 model.
 set -e
 
 ##
@@ -14,31 +15,35 @@ if [ ! -d "$TARGET/repo" ]; then
     exit 1
 fi
 
+# build the lhasa harnesses
 cd "$TARGET/repo"
+
+WORK="$TARGET/temp"
+
 export AFL_DEBUG=1
 
-if [ -z "$HARNESSES" ]; then
+if [ ! -z "$HARNESSES" ]; then
+  HARNESS_DIR="$TARGET/$HARNESSES"
+
+  # TODO(Mayant): Do I want to keep this configurable? I need a non-AFL C compiler
+  # here, OR use an instrumentation denylist.
+  RAW_CC="clang"
+
+  if [ ! -d "$HARNESS_DIR" ]; then
+    echo "harness directory $HARNESS_DIR does not exist."
+    exit 1
+  fi
+
+  echo "Building custom harnesses"
+  for HARNESS in $HARNESS_DIR/*.c; do
+    NAME=$(basename $HARNESS .c)
+    $RAW_CC -I"$TARGET/repo/lib/public" -c $HARNESS -o "$OUT/$NAME.o"
+    $CC "$OUT/$NAME.o" -o "$OUT/$NAME" \
+	    -Wl,--whole-archive "$OUT/liblhasa.a" -Wl,--no-whole-archive \
+	    $LDFLAGS $LIBS
+  done
+
+else
   echo "Harness missing"
   exit 1
 fi
-
-HARNESS_DIR="$TARGET/$HARNESSES"
-
-# Harnesses are compiled without instrumentation; only the library is
-# instrumented, and the harness is linked with the fuzzer's CC.
-RAW_CC="clang"
-
-if [ ! -d "$HARNESS_DIR" ]; then
-  echo "harness directory $HARNESS_DIR does not exist."
-  exit 1
-fi
-
-echo "Building custom harnesses"
-for HARNESS in "$HARNESS_DIR"/*.c; do
-  [ -e "$HARNESS" ] || continue
-  NAME=$(basename "$HARNESS" .c)
-  $RAW_CC -I"$TARGET/repo/lib/public" -c "$HARNESS" -o "$OUT/$NAME.o"
-  $CC "$OUT/$NAME.o" -o "$OUT/$NAME" \
-      -Wl,--whole-archive "$OUT/liblhasa.a" -Wl,--no-whole-archive \
-      $LDFLAGS $LIBS
-done
